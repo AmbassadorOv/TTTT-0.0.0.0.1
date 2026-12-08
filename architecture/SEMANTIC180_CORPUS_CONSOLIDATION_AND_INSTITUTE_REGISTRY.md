@@ -54,10 +54,11 @@ For each source page/document:
 The current connected-tool inventory did not expose an integration or workspace named “Vita”. No update to Vita is claimed here. The exact service/workspace and its connection/access route remain unresolved.
 
 ## 6. Immediate blockers to a verified 500-page update
-- The approximately 500 source pages are not present in the currently accessible Living Brain index; the accessible brain named `סמנטיקה 180 — מפת מקור` returned an empty page index.
-- No source inventory or complete page list for the 500 documents was available in the connected GitHub searches performed for this task.
+- The Library contains `CORPUS.md` (2,753 lines), `MANIFEST.json` (156 lines), `Semantic180_Scan_Index_2026-12-02_v4.xlsx`, `Semantic180_Scan_Report_2026-12-02.md`, and the `Semantic180_Corpus_v2.1.zip` archive.
+- The source manifest records 21 source files plus one derived inventory item. This is a partial corpus inventory, not evidence of 500 pages.
+- The 2026-12-02 scan report states that the original PDF is absent; 19 Markdown extraction files for pages 16–77 are referenced in the workbook but are not present as separate files; documented page coverage is 16–47, 51–77, and 174–176; pages 1–15, 48–50, and 78–173 remain unverified; and no comparison against the original PDF was possible.
 - “Vita” could not be resolved to an accessible connected service.
-- Therefore no claim is made that all 500 pages, all institute registrations, or Vita have been updated.
+- Therefore no claim is made that all 500 pages, all institute registrations, or Vita have been updated. The corpus recovery task is now PARTIALLY INVENTORIED; the missing original PDF and extraction ranges remain blockers.
 
 ## 7. Registry categories to maintain
 - Institute identity, mission, governance, and status.
