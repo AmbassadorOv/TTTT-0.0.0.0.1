@@ -1,0 +1,50 @@
+schema_version: "1.0"
+registry_status: "PLANNED"
+important: "These are virtual research and coordination desks, not physical offices or legally established branches."
+branch_template:
+  required_roles:
+    - virtual_regional_director
+    - local_context_researcher
+    - partnerships_scout
+    - project_delivery_coordinator
+    - human_liaison
+  human_liaison_status: "UNASSIGNED"
+  physical_presence_status: "NOT_ESTABLISHED"
+  external_representation: "PROHIBITED_WITHOUT_EXPLICIT_HUMAN_AUTHORIZATION"
+regional_desks:
+  - id: region-north-america
+    name: North America Desk
+    coverage: [Canada, United States, Mexico]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null
+  - id: region-latin-america
+    name: Latin America and Caribbean Desk
+    coverage: [Central America, South America, Caribbean]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null
+  - id: region-europe
+    name: Europe Desk
+    coverage: [Northern Europe, Western Europe, Central Europe, Southern Europe, Eastern Europe]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null
+  - id: region-middle-east-north-africa
+    name: Middle East and North Africa Desk
+    coverage: [Middle East, North Africa]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null
+  - id: region-sub-saharan-africa
+    name: Sub-Saharan Africa Desk
+    coverage: [West Africa, East Africa, Central Africa, Southern Africa]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null
+  - id: region-asia-pacific
+    name: Asia-Pacific Desk
+    coverage: [South Asia, East Asia, Southeast Asia, Australia, New Zealand, Pacific Islands]
+    status: PLANNED
+    director_persona_id: null
+    human_liaison: null

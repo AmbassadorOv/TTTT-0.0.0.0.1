@@ -1,0 +1,162 @@
+flowchart LR
+  OWNER["Human project owner"] --> M1["Model 1 — lead architect"]
+  M1 --> AP["Artificial Philosopher — meta-orchestrator"]
+
+  subgraph SEM["Semantic 180"]
+    LOGIC["14 logic structures"] --> ENGINE["Language / semantic engine"]
+    TERMS["175 semantic terms"] --> ENGINE
+    L48["48-layer network — Maimonides boundary"] --> ENGINE
+    SOURCES["Source studies: place / being; Abulafia kept separate"] --> ENGINE
+    ENGINE --> OUTPUT["Structured meanings, relations, constraints"]
+  end
+
+  subgraph TEAM["Think Tank Teams"]
+    T1["Nanomathematics"]
+    T2["Branches and Lineage"]
+    T3["Logical-Neural Order"]
+    T4["Cyber Department"]
+    T5["Branch Managers"]
+    T6["Multi-Agent Orchestration"]
+    T7["International Research"]
+    T8["TTTT Core"]
+    REF["Reflector / Intercom"]
+    AP --> REF
+    REF --- T1
+    REF --- T2
+    REF --- T3
+    REF --- T4
+    REF --- T5
+    REF --- T6
+    REF --- T7
+    REF --- T8
+  end
+
+  subgraph MODELS["Model roles"]
+    M2["Model 2 — websites and demos"]
+    M3["Model 3 — logic and semantic terms"]
+    M4["Model 4 — production and research"]
+    SITES["400 websites — target scope"]
+    M2 --> SITES
+  end
+  M1 --> M2
+  M1 --> M3
+  M1 --> M4
+  OUTPUT --> M2
+  OUTPUT --> M3
+  OUTPUT --> M4
+  M2 --> AP
+  M3 --> AP
+  M4 --> AP
+
+  subgraph GOLEM["Agent Fabric / GOLEM"]
+    FABRIC["Existing Agent Fabric"] --> NEURAL["GNN / SNN — proposals only"]
+    NEURAL --> GUARD["Provenance guard"]
+    GUARD --> C1["C1 attribution"]
+    C1 --> C2["C2 temporal revision"]
+    C2 --> PROC["Deterministic processor"]
+    PROC --> TRACE["Trace / FOL fallback"]
+    TRACE --> STATE["State and proof"]
+  end
+  T6 --> FABRIC
+  STATE --> REF
+
+  subgraph INSTITUTE["Virtual Global Governance Institute — prototype"]
+    HUMAN["Human principal"] --> ATLAS["Atlas — virtual institute coordinator"]
+    ATLAS --> STAFF["Rowan — chief of staff"]
+    ATLAS --> INTEGRITY["Verity — evidence and integrity"]
+    ATLAS --> POLICY["Meridian — governance and policy"]
+    ATLAS --> FINANCE["Ledger — finance and risk"]
+    ATLAS --> PARTNERS["Bridge — partnerships"]
+    ATLAS --> DELIVERY["Forge — operations and delivery"]
+    ATLAS --> REGIONS["Six virtual regional desks — planned"]
+  end
+  AP --> ATLAS
+  T5 --> REGIONS
+
+  subgraph VENTURE["Business pilot workflow — proposed"]
+    DISCOVER["Discover opportunity"] --> BRIEF["Evidence-based brief"]
+    BRIEF --> APPROVE{"Human approval"}
+    APPROVE --> PLAN["Scope, budget, milestones"]
+    PLAN --> OUTREACH{"Outreach approval"}
+    OUTREACH --> EXEC["Virtual coordination + human execution"]
+    EXEC --> METRICS["Measure actual outcomes"]
+    METRICS --> CHECK["Independent verification"]
+    CHECK --> PUBLIC["Publish verified results"]
+  end
+  PARTNERS --> DISCOVER
+  DELIVERY --> PLAN
+  FINANCE --> PLAN
+  INTEGRITY --> CHECK
+
+
+  subgraph TREASURY["Institute Treasury Office — financial authority"]
+    TREASURY_HEAD["Treasury Office"]
+    BUDGET["Budget and capital allocation"]
+    CONTROL["Cash flow, risk and financial audit"]
+    TREASURY_HEAD --> BUDGET
+    TREASURY_HEAD --> CONTROL
+  end
+
+  subgraph TRIAD["Neural Business Executive Triad — prototype"]
+    ALPHA["TYCOON ALPHA — internal strategy / sensory intelligence"]
+    BETA["TYCOON BETA — external strategy / rational structuring"]
+    GAMMA["TYCOON GAMMA — balancing strategy / meta-coordination"]
+    ALPHA -->|"market and internal signals"| BETA
+    BETA -->|"validated business structures"| GAMMA
+    GAMMA -->|"portfolio priorities and balance"| ALPHA
+    GAMMA -->|"portfolio priorities"| BETA
+    ALPHA -->|"opportunity dossiers"| TREASURY_HEAD
+    BETA -->|"feasibility, contracts and risk"| TREASURY_HEAD
+    GAMMA -->|"synergy and capital proposals"| TREASURY_HEAD
+  end
+  FINANCE --> TREASURY_HEAD
+  TREASURY_HEAD -->|"approved budgets only"| TRIAD
+  TRIAD -->|"proposals; no self-authorized spending"| VENTURE
+
+  subgraph RULES["Cross-cutting controls"]
+    DISCLOSE["Disclose virtual AI identity"]
+    AUTH["Human approval for external acts"]
+    EVIDENCE["Sources, provenance, trace and audit log"]
+    STATUS["PLANNED → SPECIFIED → PROTOTYPED → TESTED → VERIFIED"]
+    DRIFT["Drift checks and boundary preservation"]
+  end
+  DISCLOSE --> INSTITUTE
+  AUTH --> VENTURE
+  EVIDENCE --> STATE
+  STATUS --> CHECK
+  DRIFT --> ENGINE
+  DRIFT --> REF
+
+
+  subgraph TRIAD["Three neural project managers — current demonstrator"]
+    ALPHA["TYCOON ALPHA — internal strategy"]
+    BETA["TYCOON BETA — external strategy"]
+    GAMMA["TYCOON GAMMA — balancing strategy"]
+    ALPHA --> GAMMA
+    BETA --> GAMMA
+  end
+  ENGINE --> ALPHA
+  ENGINE --> BETA
+  ENGINE --> GAMMA
+
+  subgraph LEGAL["Legal coordination — prerequisite to binding activity"]
+    COUNSEL["Jurisdiction-mapped legal counsel network"]
+    COMM["Commercial traders and brokers"]
+    FIN["Financial-market professionals — licensed activities only"]
+    CONTRACTS["Mandates, contracts, authority and compliance controls"]
+    COUNSEL --> CONTRACTS
+    COMM --> CONTRACTS
+    FIN --> CONTRACTS
+  end
+  ALPHA --> COMM
+  BETA --> COMM
+  BETA --> FIN
+  GAMMA --> CONTRACTS
+
+  subgraph TREASURY["Institute Treasury Office"]
+    BUDGET["Budget, cash-flow and exposure review"]
+    HUMAN["Human authorized owner / signatory"]
+    BUDGET --> HUMAN
+  end
+  GAMMA --> BUDGET
+  CONTRACTS --> HUMAN
