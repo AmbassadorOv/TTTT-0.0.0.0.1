@@ -126,3 +126,37 @@ flowchart LR
   STATUS --> CHECK
   DRIFT --> ENGINE
   DRIFT --> REF
+
+
+  subgraph TRIAD["Three neural project managers — current demonstrator"]
+    ALPHA["TYCOON ALPHA — internal strategy"]
+    BETA["TYCOON BETA — external strategy"]
+    GAMMA["TYCOON GAMMA — balancing strategy"]
+    ALPHA --> GAMMA
+    BETA --> GAMMA
+  end
+  ENGINE --> ALPHA
+  ENGINE --> BETA
+  ENGINE --> GAMMA
+
+  subgraph LEGAL["Legal coordination — prerequisite to binding activity"]
+    COUNSEL["Jurisdiction-mapped legal counsel network"]
+    COMM["Commercial traders and brokers"]
+    FIN["Financial-market professionals — licensed activities only"]
+    CONTRACTS["Mandates, contracts, authority and compliance controls"]
+    COUNSEL --> CONTRACTS
+    COMM --> CONTRACTS
+    FIN --> CONTRACTS
+  end
+  ALPHA --> COMM
+  BETA --> COMM
+  BETA --> FIN
+  GAMMA --> CONTRACTS
+
+  subgraph TREASURY["Institute Treasury Office"]
+    BUDGET["Budget, cash-flow and exposure review"]
+    HUMAN["Human authorized owner / signatory"]
+    BUDGET --> HUMAN
+  end
+  GAMMA --> BUDGET
+  CONTRACTS --> HUMAN
