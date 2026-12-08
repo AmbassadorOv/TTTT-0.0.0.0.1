@@ -147,3 +147,9 @@ Unknown values remain explicitly marked OPEN. They must not be filled by assumpt
 - Whether any proposed activity requires a regulated entity, licence, or external licensed provider.
 
 Until these items are verified and approved, this framework remains a working specification and does not authorize live transactions.
+
+
+## 12. Semantic 180 decision update — dual trader coverage
+The business requires both commercial traders/intermediaries and financial-market professionals. Maintain separate role definitions, mandates, permissions, controls, and legal reviews for the two tracks. Commercial deal sourcing and negotiation do not confer authority to trade financial instruments. Financial-market research does not confer advice, dealing, execution, custody, or portfolio-management authority. Each regulated activity must be classified and assigned only to verified, appropriately licensed and authorized professionals in the relevant jurisdiction.
+
+The three virtual project managers are the product being demonstrated within the owner's business. They may generate and coordinate projects, but may not independently bind the business, sign contracts, transfer funds, or execute regulated transactions.
