@@ -88,6 +88,31 @@ flowchart LR
   FINANCE --> PLAN
   INTEGRITY --> CHECK
 
+
+  subgraph TREASURY["Institute Treasury Office — financial authority"]
+    TREASURY_HEAD["Treasury Office"]
+    BUDGET["Budget and capital allocation"]
+    CONTROL["Cash flow, risk and financial audit"]
+    TREASURY_HEAD --> BUDGET
+    TREASURY_HEAD --> CONTROL
+  end
+
+  subgraph TRIAD["Neural Business Executive Triad — prototype"]
+    ALPHA["TYCOON ALPHA — internal strategy / sensory intelligence"]
+    BETA["TYCOON BETA — external strategy / rational structuring"]
+    GAMMA["TYCOON GAMMA — balancing strategy / meta-coordination"]
+    ALPHA -->|"market and internal signals"| BETA
+    BETA -->|"validated business structures"| GAMMA
+    GAMMA -->|"portfolio priorities and balance"| ALPHA
+    GAMMA -->|"portfolio priorities"| BETA
+    ALPHA -->|"opportunity dossiers"| TREASURY_HEAD
+    BETA -->|"feasibility, contracts and risk"| TREASURY_HEAD
+    GAMMA -->|"synergy and capital proposals"| TREASURY_HEAD
+  end
+  FINANCE --> TREASURY_HEAD
+  TREASURY_HEAD -->|"approved budgets only"| TRIAD
+  TRIAD -->|"proposals; no self-authorized spending"| VENTURE
+
   subgraph RULES["Cross-cutting controls"]
     DISCLOSE["Disclose virtual AI identity"]
     AUTH["Human approval for external acts"]
