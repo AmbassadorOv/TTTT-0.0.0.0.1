@@ -1,0 +1,164 @@
+flowchart LR
+  OWNER["Project Owner / Human Authority"] --> M1["Model 1 — Lead Architect"]
+  M1 --> COORD["Architecture, coordination, review and approval gates"]
+
+  subgraph S180["SEMANTIC 180 — language and meaning infrastructure"]
+    SLOG["Logic layer — 14 structures"]
+    STERM["Semantic network — 175 terms"]
+    S48["48-layer network — Maimonides source boundary"]
+    SPLACE["Source studies: Place / levels of being"]
+    SABU["Abulafia study — separate bounded track"]
+    SENGINE["Language / semantic engine — prototype target"]
+    SLOG --> SENGINE
+    STERM --> SENGINE
+    S48 --> SENGINE
+    SPLACE --> SENGINE
+    SABU -. "separate source boundary" .-> SENGINE
+    SENGINE --> SOUT["Structured meanings, relations, constraints and task definitions"]
+  end
+
+  subgraph MODELS["MODEL ROLES — project coordination"]
+    M2["Model 2 — websites and demonstrations"]
+    M3["Model 3 — logical / semantic layer work"]
+    M4["Model 4 — additional production and research"]
+    WEB400["400 websites — target scope; implementation status to verify"]
+    M2 --> WEB400
+  end
+
+  COORD --> M2
+  COORD --> M3
+  COORD --> M4
+  SOUT --> M2
+  SOUT --> M3
+  SOUT --> M4
+
+  subgraph TTTT["THINK TANK TEAMS — research network"]
+    AP["Artificial Philosopher — meta-orchestrator"]
+    REF["Reflector / Intercom"]
+    NANO["01 Nanomathematics"]
+    LINEAGE["02 Branches and Lineage"]
+    LOGNEU["03 Logical-Neural Order"]
+    CYBER["04 Cyber Department"]
+    BRANCH["05 Branch Managers"]
+    MULTI["06 Multi-Agent Orchestration"]
+    INTL["07 TTTT / International Research"]
+    CORE["08 TTTT Core"]
+    AP <--> REF
+    REF <--> NANO
+    REF <--> LINEAGE
+    REF <--> LOGNEU
+    REF <--> CYBER
+    REF <--> BRANCH
+    REF <--> MULTI
+    REF <--> INTL
+    REF <--> CORE
+  end
+
+  M1 --> AP
+  M2 --> TTTT
+  M3 --> TTTT
+  M4 --> TTTT
+
+  subgraph AGENT["AGENT FABRIC / GOLEM — controlled computation"]
+    FABRIC["Existing Agent Fabric"]
+    NEURAL["GNN / SNN neural substrate — proposal only"]
+    GUARD["Provenance Guard"]
+    C1["C1 — attribution resolver"]
+    C2["C2 — temporal revision resolver"]
+    CLASSIFY["Conflict classification"]
+    PROC["Deterministic processor"]
+    TRACE["Trace / FOL fallback"]
+    STATE["State / proof record"]
+    FABRIC --> NEURAL --> GUARD --> C1 --> C2 --> CLASSIFY --> PROC
+    PROC --> TRACE --> STATE
+    PROC -->|"commit only after conditions"| STATE
+  end
+
+  MULTI --> FABRIC
+  SOUT --> FABRIC
+  STATE --> REF
+
+  subgraph VGGI["VIRTUAL GLOBAL GOVERNANCE INSTITUTE — prototype specification"]
+    HUMAN["Human Principal / project owner"]
+    ATLAS["Atlas — institute orchestrator"]
+    ROWAN["Rowan — chief of staff"]
+    VERITY["Verity — evidence and integrity"]
+    MERIDIAN["Meridian — governance and policy"]
+    LEDGER["Ledger — finance and risk"]
+    BRIDGE["Bridge — partnerships and business development"]
+    FORGE["Forge — operations and delivery"]
+    HUMAN --> ATLAS
+    ATLAS --> ROWAN
+    ATLAS --> VERITY
+    ATLAS --> MERIDIAN
+    ATLAS --> LEDGER
+    ATLAS --> BRIDGE
+    ATLAS --> FORGE
+    subgraph REGIONS["Six planned virtual regional desks — not physical offices"]
+      NA["North America"]
+      LATAM["Latin America and Caribbean"]
+      EUR["Europe"]
+      MENA["Middle East and North Africa"]
+      AFR["Sub-Saharan Africa"]
+      APAC["Asia-Pacific"]
+    end
+    ATLAS --> REGIONS
+    REGIONS --> LOCAL["Regional research, context, partner mapping and delivery"]
+    LOCAL --> HUMAN
+  end
+
+  AP --> ATLAS
+  BRANCH --> REGIONS
+  MULTI --> ATLAS
+
+  subgraph BUSINESS["BUSINESS VENTURE WORKFLOW — controlled pilot"]
+    DISC["Opportunity discovery"]
+    BRIEF["Evidence-based opportunity brief"]
+    GATE1{"Human approval"}
+    PLAN["Scope, budget, roles and milestones"]
+    GATE2{"Approval for outreach / commitment"}
+    EXEC["Virtual coordination + human execution"]
+    MEASURE["Measure actual delivery, costs and outcomes"]
+    VERIFY["Independent verification"]
+    PUBLISH["Publish substantiated results only"]
+    DISC --> BRIEF --> GATE1
+    GATE1 -->|approved| PLAN --> GATE2
+    GATE2 -->|approved| EXEC --> MEASURE --> VERIFY --> PUBLISH
+    GATE1 -->|rejected| HOLD["Stop / revise"]
+    GATE2 -->|rejected| HOLD
+  end
+
+  BRIDGE --> DISC
+  FORGE --> PLAN
+  LEDGER --> PLAN
+  VERITY --> VERIFY
+  EXEC --> REF
+
+  subgraph CONTROL["CROSS-CUTTING GOVERNANCE AND EVIDENCE"]
+    ID["AI identity disclosure"]
+    AUTH["Human authorization for external acts"]
+    PROV["Source, provenance and trace"]
+    STATUS["Status lifecycle: PLANNED → SPECIFIED → PROTOTYPED → TESTED → VERIFIED"]
+    DRIFT["Drift checks and boundary preservation"]
+    AUDIT["Decision and action log"]
+  end
+
+  COORD --> AUTH
+  AP --> PROV
+  VERITY --> STATUS
+  VERITY --> PROV
+  ID --> VGGI
+  AUTH --> BUSINESS
+  PROV --> STATE
+  DRIFT --> SENGINE
+  DRIFT --> REF
+  AUDIT --> VERIFY
+
+  classDef current fill:#dbeafe,stroke:#2563eb,color:#111827;
+  classDef specified fill:#dcfce7,stroke:#16a34a,color:#111827;
+  classDef planned fill:#fef3c7,stroke:#d97706,color:#111827;
+  classDef control fill:#f3e8ff,stroke:#9333ea,color:#111827;
+  class M1,AP,REF,NANO,LINEAGE,LOGNEU,CYBER,BRANCH,MULTI,INTL,CORE,FABRIC,GUARD,C1,C2,CLASSIFY,PROC,TRACE,STATE current;
+  class SLOG,STERM,S48,SPLACE,SABU,NEURAL,ATLAS,ROWAN,VERITY,MERIDIAN,LEDGER,BRIDGE,FORGE specified;
+  class SENGINE,WEB400,NA,LATAM,EUR,MENA,AFR,APAC,DISC,BRIEF,PLAN,EXEC,MEASURE,VERIFY,PUBLISH planned;
+  class OWNER,COORD,HUMAN,GATE1,GATE2,ID,AUTH,PROV,STATUS,DRIFT,AUDIT control;
