@@ -99,3 +99,13 @@ No component may be promoted to a later state without recorded evidence and the 
 5. Establish legal counsel selection criteria and jurisdiction coverage.
 6. Design a small pilot with a capped budget, a real baseline, and independent outcome verification.
 7. Integrate the triad into the Semantic 180 architecture only after the relevant semantic boundaries and provenance requirements are tested.
+
+
+## 8. Semantic 180 execution update — 2026-12-08
+The triad is the current demonstrator product: three virtual project managers that demonstrate project generation and management along the previously defined route. They operate within the owner's business and are not three independent companies.
+
+The three strategy modes are fixed as: Alpha = internal; Beta = external; Gamma = balancing and coordination. The Institute Treasury Office reviews budgets and exposure. The legal coordination network is a prerequisite before binding contracts or live transactions.
+
+Trader coverage is explicitly dual-track: (1) commercial sourcing, brokerage, procurement, distribution, partnership and deal negotiation; and (2) financial-market research and regulated activities only through appropriately licensed and authorized professionals. These are distinct workstreams and must not be conflated.
+
+The immediate build priority is the demonstrator triad plus legal/professional coordination. Parliament, global governance expansion, robotic cities and international research institutes remain downstream layers, not claims of current deployment.
