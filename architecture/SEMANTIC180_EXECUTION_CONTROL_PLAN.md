@@ -33,7 +33,7 @@ Status vocabulary: PLANNED → SPECIFIED → IN PROGRESS → PRODUCED → VERIFI
 - Track per-source status: NOT INVENTORIED, INVENTORIED, READ, CHANGE PROPOSED, UPDATED, VERIFIED.
 **Outputs:** Corpus manifest, source-to-architecture crosswalk, unresolved-source list, change log.  
 **Acceptance gate:** Every claimed source has a resolvable file reference and a recorded reading/verification state. No corpus-wide completion claim until all listed items are accounted for.  
-**Current status:** BLOCKED — complete source inventory is not present in the currently accessible workspace.
+**Current status:** PARTIALLY INVENTORIED — Library contains `CORPUS.md` (2,753 lines), `MANIFEST.json` (21 source files plus one derived inventory item), scan index v4, scan report 2026-12-02, and corpus archive v2.1. The scan report identifies missing original PDF, missing separate extraction files for pages 16–77, and unverified page ranges 1–15, 48–50, and 78–173. The reported 500-page total is not verified.
 
 ### WP-01 — Triad demonstrator specification
 **Lead roles:** Alpha, Beta, Gamma (design roles); Architecture validates boundaries.  
@@ -104,7 +104,7 @@ Status vocabulary: PLANNED → SPECIFIED → IN PROGRESS → PRODUCED → VERIFI
 - Independent evaluator/auditor: verify evidence, control operation, and reported outcomes.
 
 ## 5. Blockers and evidence required
-1. **500-page corpus:** provide or connect the actual source inventory/files; the reported page count alone is not a manifest.
+1. **500-page corpus:** partial inventory located. Recover the original PDF and missing extraction/source files; reconcile the 21-file manifest and the scan outputs before claiming full coverage.
 2. **Vita:** integration/workspace not resolved in the connected tools; no update is claimed.
 3. **Brainbase:** organization/agent access has not been verified; no agent changes or deployments are claimed.
 4. **Legal network:** target jurisdictions and actual counsel engagement evidence are absent.
